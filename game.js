@@ -840,7 +840,7 @@ function drawGameScreen() {
     ctx.textBaseline = 'middle';
     ctx.shadowColor = 'rgba(46,204,113,0.5)';
     ctx.shadowBlur = 15;
-    ctx.fillText('🦸⚔️', player.x, player.y);
+    ctx.fillText('🦸', player.x, player.y);
     ctx.shadowBlur = 0;
     ctx.globalAlpha = 1;
     
